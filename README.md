@@ -8,7 +8,7 @@
 
 Beltora is a front-end demonstration of an online department store set inside a working sorting hall. Instead of browsing a grid, visitors scroll along a single conveyor belt that carries 24 products through six departments. They can pick a product up, turn it round, choose a colour and watch a suction arm pack it into an open carton. The carton rides on a small robot that follows them through the hall. At checkout it is sealed, labelled and driven to a delivery van.
 
-The concept was inspired by the general experience of large online marketplaces such as Amazon: search first, clear departments, daily deals, a fast route to the cart and order tracking. The name, identity, code, 3D models, products and texts are original. Beltora is not affiliated with Amazon.
+Beltora follows the general experience of a large online marketplace: search first, clear departments, daily deals, a fast route to the cart and order tracking. The name, identity, code, 3D models, products and texts are original. Beltora is not affiliated with Amazon.
 
 > Beltora is a demonstration. The products are fictional, no payment is taken and nothing is shipped.
 
